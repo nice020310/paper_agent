@@ -1,0 +1,22 @@
+[
+  {"query":"Which metrics evaluate image quality?","text":"PSNR and SSIM are used to evaluate image quality.","label":1},
+  {"query":"Which embedding model is used?","text":"The system uses all-MiniLM-L6-v2 to create 384-dimensional vectors.","label":1},
+  {"query":"Why use Chroma instead of FAISS?","text":"Chroma simplifies document and metadata management, while FAISS focuses on high-performance vector search.","label":1},
+  {"query":"What is the chunk overlap?","text":"Chunks use size 1000 and overlap 100 to preserve boundary context.","label":1},
+  {"query":"Does the current system use reranking?","text":"The current version has no independent reranker; it is a planned improvement.","label":1},
+  {"query":"How does RRF combine retrieval results?","text":"RRF sums reciprocal rank contributions from BM25 and dense retrieval.","label":1},
+  {"query":"What vector database stores the chunks?","text":"Chunk text, embeddings, and page metadata are stored in Chroma.","label":1},
+  {"query":"Why was TF-IDF replaced?","text":"Embedding retrieval was introduced to improve semantic recall over TF-IDF.","label":1},
+  {"query":"What happens when no evidence is retrieved?","text":"The system refuses to answer when relevant sources are absent.","label":1},
+  {"query":"How are PDF pages parsed?","text":"PyMuPDF extracts text while preserving page_number metadata.","label":1},
+  {"query":"Which GPU scheduler is used?","text":"PSNR and SSIM are used to evaluate image quality.","label":0},
+  {"query":"Which cross-encoder was already used in the old system?","text":"The current version has no independent reranker; it is a planned improvement.","label":0},
+  {"query":"What is the training learning rate?","text":"The system uses all-MiniLM-L6-v2 to create 384-dimensional vectors.","label":0},
+  {"query":"Which Kubernetes version runs production?","text":"Chunk text, embeddings, and page metadata are stored in Chroma.","label":0},
+  {"query":"Who is the paper's corresponding author?","text":"RRF sums reciprocal rank contributions from BM25 and dense retrieval.","label":0},
+  {"query":"What dataset license applies?","text":"PyMuPDF extracts text while preserving page_number metadata.","label":0},
+  {"query":"How many GPUs were used for training?","text":"Embedding retrieval was introduced to improve semantic recall over TF-IDF.","label":0},
+  {"query":"What was the production p99 latency?","text":"Chunks use size 1000 and overlap 100 to preserve boundary context.","label":0},
+  {"query":"Which optimizer trained the model?","text":"Chroma simplifies document and metadata management, while FAISS focuses on vector search.","label":0},
+  {"query":"What is the RabbitMQ routing key?","text":"The system refuses to answer when relevant sources are absent.","label":0}
+]
